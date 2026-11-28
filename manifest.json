@@ -3296,6 +3296,47 @@
       "discovered_by": "Charles Messier, 1764",
       "discovered_year": 1764,
       "description": "Triangulum is the third-largest galaxy in the Local Group, after Andromeda and the Milky Way. Its light takes about three million years to reach us. We see the disc nearly face-on, so you can follow its loose spiral arms away from the centre. Blue patches mark groups of young stars; pink knots are clouds of hydrogen glowing in their light.\n\nLook just above and right of the centre for NGC 604, the brightest pink patch. This stellar nursery stretches nearly 1,500 light-years across. The young stars inside are not just lighting the cloud: their winds are carving cavities in it."
+    },
+    {
+      "file": "web/display/NGC1360-Robins-Egg-Nebula_2048.jpg",
+      "thumb": "web/thumbs/NGC1360-Robins-Egg-Nebula_1200.jpg",
+      "original": "NGC1360_Robins_Egg_Final_sig.jpg",
+      "label": "NGC 1360 Robin's Egg Nebula",
+      "slug": "ngc-1360-robins-egg-nebula",
+      "solved": true,
+      "engine": "astrometry.net-local",
+      "corners": [
+        [
+          52.95940882,
+          -26.04975449
+        ],
+        [
+          53.67479311,
+          -26.04781182
+        ],
+        [
+          53.67256779,
+          -25.6785342
+        ],
+        [
+          52.95938938,
+          -25.68058729
+        ]
+      ],
+      "ra_deg": 53.31652865,
+      "dec_deg": -25.86452901,
+      "fov_w_deg": 0.642733,
+      "fov_h_deg": 0.369231,
+      "pixscale_arcsec": 1.1304,
+      "width_px": 2048,
+      "height_px": 1177,
+      "constellation": "Fornax",
+      "distance_ly": "1,400",
+      "distance_note": "About 421 parsecs (Miszalski et al. 2018); estimates vary.",
+      "discovered_by": "Recorded by Friedrich Winnecke, 1868; independently seen by other observers.",
+      "discovered_year": 1868,
+      "description": "The Robin’s Egg Nebula is a cloud of gas in the southern constellation of Fornax, about 1,400 light-years away. It’s called a planetary nebula because objects like this looked like little planetary discs through early telescopes, not because planets formed it. The gas was shed by a dying star, and glowing oxygen gives the oval its blue-green colour.\n\nLook beyond the bright shell for the little red knots at lower right and the much fainter ones at upper left. Inside the shell, the bright point near the centre hides a pair of stars that orbit each other roughly every five months. The twelve hours of exposure reveal both the mottled texture inside the oval and the faint knots beyond it.",
+      "captured": "2026-09"
     }
   ]
 }
