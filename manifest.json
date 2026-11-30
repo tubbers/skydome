@@ -3337,6 +3337,48 @@
       "discovered_year": 1868,
       "description": "The Robin’s Egg Nebula is a cloud of gas in the southern constellation of Fornax, about 1,400 light-years away. It’s called a planetary nebula because objects like this looked like little planetary discs through early telescopes, not because planets formed it. The gas was shed by a dying star, and glowing oxygen gives the oval its blue-green colour.\n\nLook beyond the bright shell for the little red knots at lower right and the much fainter ones at upper left. Inside the shell, the bright point near the centre hides a pair of stars that orbit each other roughly every five months. The twelve hours of exposure reveal both the mottled texture inside the oval and the faint knots beyond it.",
       "captured": "2026-09"
+    },
+    {
+      "file": "web/display/NGC2020-Cosmic-Reef_2048.jpg",
+      "thumb": "web/thumbs/NGC2020-Cosmic-Reef_1200.jpg",
+      "original": "NGC2020_HOO_MAS_revela_Lighthouse_sig.jpg",
+      "label": "NGC 2020 and NGC 2014 (Cosmic Reef)",
+      "slug": "ngc-2020-cosmic-reef",
+      "solved": true,
+      "engine": "astrometry.net-local",
+      "corners": [
+        [
+          82.55175009,
+          -67.80199485
+        ],
+        [
+          84.32834911,
+          -67.8003443
+        ],
+        [
+          84.30985907,
+          -67.4231847
+        ],
+        [
+          82.56580949,
+          -67.42593051
+        ]
+      ],
+      "ra_deg": 83.44261143,
+      "dec_deg": -67.61584406,
+      "fov_w_deg": 0.671217,
+      "fov_h_deg": 0.376102,
+      "pixscale_arcsec": 1.177,
+      "width_px": 2048,
+      "height_px": 1152,
+      "mirrored": false,
+      "constellation": "Dorado",
+      "distance_ly": "163,000",
+      "distance_note": "Approximate distance to the Large Magellanic Cloud.",
+      "discovered_by": "John Herschel (NGC 2020, 1836)",
+      "discovered_year": 1836,
+      "description": "Two very different stellar nurseries share this frame in Dorado, some 163,000 light-years away in the Large Magellanic Cloud. On the left, the young stars inside NGC 2014 light up a vast cloud of hydrogen. Their winds hollow out cavities in the gas, leaving bright red rims where it piles up. Just above and to the right of that cloud is NGC 2020, the much smaller blue ring. A single ageing Wolf–Rayet star has blown off its outer layers, sweeping the gas into a shell that glows with oxygen.\n\nJohn Herschel recorded the blue nebula in 1836. Nearly two centuries later, Hubble chose the pair for its 30th anniversary portrait in 2020, nicknaming it the Cosmic Reef because the luminous clouds looked like an underwater landscape. Look for the fine threads across the red cloud and the thin inner edge of the blue ring. This wider view shows how much glowing gas surrounds the famous pair.",
+      "captured": "2026-10 to 2026-11"
     }
   ]
 }
