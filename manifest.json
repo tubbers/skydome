@@ -3422,6 +3422,49 @@
       "discovered_year": 1962,
       "description": "The Boogeyman Nebula is a cloud of cold dust in Orion. Its dark lanes block the light behind them, silhouetting the cloud against the red hydrogen glow of Barnard’s Loop, the great arc that curves around Orion’s Belt and Sword. Near the upper right, the reflection nebula vdB 62 shines by scattering starlight. Spitzer’s infrared images revealed young stars forming inside dust too thick for visible light to penetrate.",
       "captured": "2026-11"
+    },
+    {
+      "label": "NGC 1316 (Fornax A)",
+      "slug": "ngc-1316-fornax-a",
+      "file": "web/display/NGC1316-Fornax-A_2047.jpg",
+      "thumb": "web/thumbs/NGC1316-Fornax-A_1200.jpg",
+      "original": "NGC1316  sycon_starless_revela_sig.jpg",
+      "solved": true,
+      "engine": "astrometry.net-local",
+      "constellation": "Fornax",
+      "distance_ly": "60,000,000",
+      "distance_note": "ESO gives about 60 million light-years; a Hubble release gives about 75 million.",
+      "discovered_by": "James Dunlop, 1826 (Parramatta, near Sydney)",
+      "discovered_year": 1826,
+      "site": "nebula-nest",
+      "description": "At first glance, Fornax A looks like a smooth oval of starlight. Look around its bright centre and the picture changes: broad, faint arcs curl through the outer halo, and dark dust threads through the core. Those features are evidence of past galaxy mergers. A major merger with a gas-rich galaxy may have happened about three billion years ago. The small spiral immediately to the left is its neighbour NGC 1317. The name Fornax A comes from the galaxy’s powerful radio emission; the vast radio lobes aren’t visible in this optical image.",
+      "captured": "2026-11",
+      "corners": [
+        [
+          50.20590883,
+          -35.95401141
+        ],
+        [
+          49.76176249,
+          -37.82810244
+        ],
+        [
+          51.38209962,
+          -38.0625213
+        ],
+        [
+          51.78894358,
+          -36.18219374
+        ]
+      ],
+      "ra_deg": 50.78570688,
+      "dec_deg": -37.00983135,
+      "fov_w_deg": 1.90745,
+      "fov_h_deg": 1.299765,
+      "pixscale_arcsec": 3.3562,
+      "width_px": 2047,
+      "height_px": 1394,
+      "mirrored": false
     }
   ]
 }
