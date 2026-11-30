@@ -3379,6 +3379,49 @@
       "discovered_year": 1836,
       "description": "Two very different stellar nurseries share this frame in Dorado, some 163,000 light-years away in the Large Magellanic Cloud. On the left, the young stars inside NGC 2014 light up a vast cloud of hydrogen. Their winds hollow out cavities in the gas, leaving bright red rims where it piles up. Just above and to the right of that cloud is NGC 2020, the much smaller blue ring. A single ageing Wolf–Rayet star has blown off its outer layers, sweeping the gas into a shell that glows with oxygen.\n\nJohn Herschel recorded the blue nebula in 1836. Nearly two centuries later, Hubble chose the pair for its 30th anniversary portrait in 2020, nicknaming it the Cosmic Reef because the luminous clouds looked like an underwater landscape. Look for the fine threads across the red cloud and the thin inner edge of the blue ring. This wider view shows how much glowing gas surrounds the famous pair.",
       "captured": "2026-10 to 2026-11"
+    },
+    {
+      "file": "web/display/LDN1622-Boogeyman-Nebula_2048.jpg",
+      "thumb": "web/thumbs/LDN1622-Boogeyman-Nebula_1200.jpg",
+      "original": "LDN_1622_boogie_sig.jpg",
+      "label": "LDN 1622 (Boogeyman Nebula)",
+      "slug": "ldn-1622-boogeyman-nebula",
+      "solved": true,
+      "engine": "astrometry.net-local",
+      "corners": [
+        [
+          88.45851586,
+          3.22124504
+        ],
+        [
+          88.06501979,
+          1.05267171
+        ],
+        [
+          89.51443081,
+          0.79109926
+        ],
+        [
+          89.9089132,
+          2.95982971
+        ]
+      ],
+      "ra_deg": 88.98685592,
+      "dec_deg": 2.00653469,
+      "fov_w_deg": 2.203932,
+      "fov_h_deg": 1.47169,
+      "pixscale_arcsec": 3.875,
+      "width_px": 2048,
+      "height_px": 1368,
+      "mirrored": false,
+      "site": "nebula-nest",
+      "constellation": "Orion",
+      "distance_ly": "1,360",
+      "distance_note": "A 2020 dust-distance study estimated 418 parsecs (about 1,360 light-years); NASA’s Astronomy Picture of the Day gives a rough estimate of 1,500 light-years.",
+      "discovered_by": "Catalogued by Beverly Lynds in 1962",
+      "discovered_year": 1962,
+      "description": "The Boogeyman Nebula is a cloud of cold dust in Orion. Its dark lanes block the light behind them, silhouetting the cloud against the red hydrogen glow of Barnard’s Loop, the great arc that curves around Orion’s Belt and Sword. Near the upper right, the reflection nebula vdB 62 shines by scattering starlight. Spitzer’s infrared images revealed young stars forming inside dust too thick for visible light to penetrate.",
+      "captured": "2026-11"
     }
   ]
 }
