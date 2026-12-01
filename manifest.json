@@ -3426,11 +3426,11 @@
     {
       "label": "NGC 1316 (Fornax A)",
       "slug": "ngc-1316-fornax-a",
-      "file": "web/display/NGC1316-Fornax-A_2047.jpg",
-      "thumb": "web/thumbs/NGC1316-Fornax-A_1200.jpg",
-      "original": "NGC1316  sycon_starless_revela_sig.jpg",
+      "file": "web/display/NGC1316-Fornax-A-reedit_2048.jpg",
+      "thumb": "web/thumbs/NGC1316-Fornax-A-reedit_1200.jpg",
+      "original": "Galaxias-NGC-1316-7ff75194_sig.jpg",
       "solved": true,
-      "engine": "astrometry.net-local",
+      "engine": "astrometry.net-local-registered",
       "constellation": "Fornax",
       "distance_ly": "60,000,000",
       "distance_note": "ESO gives about 60 million light-years; a Hubble release gives about 75 million.",
@@ -3441,29 +3441,29 @@
       "captured": "2026-11",
       "corners": [
         [
-          50.20590883,
-          -35.95401141
+          50.19311702,
+          -36.00917464
         ],
         [
-          49.76176249,
-          -37.82810244
+          49.7594161,
+          -37.83766522
         ],
         [
-          51.38209962,
-          -38.0625213
+          51.56383547,
+          -38.09723698
         ],
         [
-          51.78894358,
-          -36.18219374
+          51.95692645,
+          -36.26205552
         ]
       ],
-      "ra_deg": 50.78570688,
-      "dec_deg": -37.00983135,
-      "fov_w_deg": 1.90745,
-      "fov_h_deg": 1.299765,
-      "pixscale_arcsec": 3.3562,
-      "width_px": 2047,
-      "height_px": 1394,
+      "ra_deg": 50.86888762,
+      "dec_deg": -37.0552776,
+      "fov_w_deg": 1.861535,
+      "fov_h_deg": 1.44656,
+      "pixscale_arcsec": 3.2727,
+      "width_px": 2048,
+      "height_px": 1591,
       "mirrored": false
     }
   ]
